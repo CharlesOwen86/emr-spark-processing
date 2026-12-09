@@ -1,0 +1,25 @@
+# Copy to terraform.tfvars (gitignored) and fill in account-specific values.
+#   cp terraform/terraform.tfvars.example terraform/terraform.tfvars
+
+aws_region   = "us-east-1"
+project_name = "emr-spark"
+environment  = "dev"
+
+# Leave empty to let Terraform generate a unique bucket name.
+bucket_name = ""
+
+# Cluster is off by default. Flip only when you accept EC2 charges.
+enable_emr      = false
+enable_emr_step = false
+
+# Required when enable_emr is true.
+subnet_id    = "subnet-xxxxxxxx"
+ec2_key_name = "" # optional; needed for SSH from Cloud9
+
+emr_release_label    = "emr-6.15.0"
+master_instance_type = "m5.xlarge"
+core_instance_type   = "m5.xlarge"
+core_instance_count  = 1
+
+keep_job_flow_alive_when_no_steps = true
+idle_timeout_seconds              = 3600

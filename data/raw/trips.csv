@@ -1,0 +1,9 @@
+trip_id,rider_id,started_at,ended_at,start_station,end_station,mode,city,fare_usd,distance_km,is_member
+T-1001,R-41,2026-03-02T08:12:00Z,2026-03-02T08:34:00Z,Harbor East,Fells Point,bus,Baltimore,2.50,4.1,true
+T-1002,R-18,2026-03-02T08:15:00Z,2026-03-02T08:22:00Z,Charles Center,Penn Station,rail,Baltimore,3.00,2.4,true
+T-1003,R-07,2026-03-02T12:40:00Z,2026-03-02T13:05:00Z,Inner Harbor,Fort McHenry,ferry,Baltimore,6.00,5.8,false
+T-1004,R-41,2026-03-02T17:50:00Z,2026-03-02T18:18:00Z,Fells Point,Canton,bus,Baltimore,2.50,3.6,true
+T-1005,R-22,2026-03-03T07:05:00Z,2026-03-03T07:31:00Z,Federal Hill,Johns Hopkins,bus,Baltimore,2.50,5.2,false
+T-1006,R-55,2026-03-03T09:10:00Z,2026-03-03T09:19:00Z,Penn Station,Charles Center,rail,Baltimore,3.00,2.4,true
+,R-99,2026-03-02T10:00:00Z,2026-03-02T10:10:00Z,Nowhere,Somewhere,bus,Baltimore,2.50,1.0,false
+T-BAD-BWI,R-00,2026-03-02T10:00:00Z,2026-03-02T09:50:00Z,A,B,bus,Baltimore,1.00,0.4,false

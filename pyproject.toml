@@ -1,0 +1,31 @@
+[project]
+name = "emr-spark-processing"
+version = "1.0.0"
+description = "Apache Spark batch job on AWS EMR: CSV/JSON to parquet, local pandas path, EMR Steps"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+  "ignore::DeprecationWarning",
+]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 110
+src = ["spark", "tests"]
+exclude = [".venv", "data", "terraform/.terraform", "dist"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["spark"]
+
+[tool.ruff.lint.per-file-ignores]
+"spark/job.py" = ["E402"]

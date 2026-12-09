@@ -1,0 +1,28 @@
+[
+  {
+    "Name": "trips-csv-json-to-parquet",
+    "ActionOnFailure": "CONTINUE",
+    "Type": "CUSTOM_JAR",
+    "Jar": "command-runner.jar",
+    "Args": [
+      "spark-submit",
+      "--deploy-mode",
+      "cluster",
+      "--master",
+      "yarn",
+      "--name",
+      "emr-spark-trips",
+      "--py-files",
+      "s3://REPLACE_BUCKET/scripts/spark.zip",
+      "s3://REPLACE_BUCKET/scripts/spark/job.py",
+      "--input",
+      "s3://REPLACE_BUCKET/raw/csv",
+      "--input",
+      "s3://REPLACE_BUCKET/raw/json",
+      "--output",
+      "s3://REPLACE_BUCKET/warehouse/trips",
+      "--input-format",
+      "auto"
+    ]
+  }
+]

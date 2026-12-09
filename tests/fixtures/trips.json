@@ -1,0 +1,28 @@
+[
+  {
+    "trip_id": "T-FIX-J1",
+    "rider_id": "R-8",
+    "started_at": "2026-03-03T08:00:00Z",
+    "ended_at": "2026-03-03T08:18:00Z",
+    "start_station": "Delta",
+    "end_station": "Echo",
+    "mode": "ferry",
+    "city": "Austin",
+    "fare_usd": 7.0,
+    "distance_km": 9.1,
+    "is_member": true
+  },
+  {
+    "trip_id": "T-FIX-J2",
+    "rider_id": "R-9",
+    "started_at": "2026-03-03T12:00:00Z",
+    "ended_at": "2026-03-03T12:06:00Z",
+    "start_station": "Echo",
+    "end_station": "Delta",
+    "mode": "bus",
+    "city": "Austin",
+    "fare_usd": 1.5,
+    "distance_km": 1.4,
+    "is_member": "yes"
+  }
+]

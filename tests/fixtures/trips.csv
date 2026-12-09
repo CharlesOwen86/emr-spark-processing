@@ -1,0 +1,6 @@
+trip_id,rider_id,started_at,ended_at,start_station,end_station,mode,city,fare_usd,distance_km,is_member
+T-FIX-1,R-1,2026-03-02T08:00:00Z,2026-03-02T08:10:00Z,Alpha,Bravo,bus,Austin,1.50,1.2,true
+T-FIX-2,R-2,2026-03-02T09:00:00Z,2026-03-02T09:40:00Z,Alpha,Charlie,rail,Austin,3.25,6.0,false
+,R-3,2026-03-02T10:00:00Z,2026-03-02T10:05:00Z,Alpha,Bravo,bus,Austin,1.50,1.0,true
+T-FIX-NEG,R-4,2026-03-02T11:00:00Z,2026-03-02T10:00:00Z,Alpha,Bravo,bus,Austin,1.50,1.0,false
+T-FIX-LONG,R-5,2026-03-02T06:00:00Z,2026-03-03T12:00:00Z,Alpha,Bravo,bus,Austin,1.50,1.0,false
